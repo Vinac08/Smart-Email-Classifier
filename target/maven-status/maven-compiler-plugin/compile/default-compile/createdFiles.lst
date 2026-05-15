@@ -1,0 +1,17 @@
+com\smartemail\ml\TextVectorizer.class
+com\smartemail\ui\SceneConnector.class
+com\smartemail\ml\SpamKeywords.class
+com\smartemail\ml\DatasetLoader$LabeledMessage.class
+com\smartemail\ml\ModelIO$SavedModel.class
+com\smartemail\ml\ModelIO.class
+com\smartemail\ml\NaiveBayesClassifier$WordContribution.class
+com\smartemail\ui\LandingPage.class
+com\smartemail\ml\Metrics.class
+com\smartemail\ml\DatasetLoader.class
+com\smartemail\App.class
+com\smartemail\ml\NaiveBayesClassifier.class
+com\smartemail\ml\EmailClassifier$ClassificationDetails.class
+com\smartemail\ml\EmailClassifier$ClassificationResult.class
+com\smartemail\ml\Trainer.class
+com\smartemail\ml\EmailClassifier.class
+com\smartemail\ui\EmailClassifierApp.class

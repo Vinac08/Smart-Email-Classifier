@@ -1,0 +1,194 @@
+.root {
+  -fx-background-color: #0b1220;
+}
+
+.panel {
+  -fx-background-color: transparent;
+}
+
+.title {
+  -fx-font-size: 22px;
+  -fx-font-weight: 800;
+  -fx-text-fill: #dadfe8;
+}
+
+.subtitle {
+  -fx-font-size: 13px;
+  -fx-text-fill: #a9b7d1;
+}
+
+.sectionTitle {
+  -fx-font-size: 16px;
+  -fx-font-weight: 700;
+  -fx-text-fill: #e7eefc;
+}
+
+.sectionLabel {
+  -fx-font-size: 13px;
+  -fx-font-weight: 700;
+  -fx-text-fill: #cfe0ff;
+}
+
+.muted {
+  -fx-text-fill: #9fb0cf;
+  -fx-font-size: 12px;
+}
+
+.tip {
+  -fx-text-fill: #8ca2c9;
+  -fx-font-size: 12px;
+  -fx-padding: 8 10 8 10;
+  -fx-background-color: rgba(255, 255, 255, 0.06);
+  -fx-background-radius: 12;
+}
+
+.card {
+  -fx-background-color: rgba(255, 255, 255, 0.06);
+  -fx-background-radius: 16;
+  -fx-border-radius: 16;
+  -fx-border-color: rgba(255, 255, 255, 0.1);
+}
+
+.input,
+.textarea {
+  -fx-background-color: rgba(246, 246, 246, 0.93);
+  -fx-text-fill: #000000;
+  -fx-prompt-text-fill: rgba(231, 238, 252, 0.45);
+  -fx-background-radius: 14;
+  -fx-border-radius: 14;
+  -fx-border-color: rgba(255, 255, 255, 0.1);
+  -fx-padding: 10 12 10 12;
+}
+
+.textarea {
+  -fx-highlight-fill: rgba(70, 130, 255, 0.25);
+}
+
+.btn {
+  -fx-background-radius: 14;
+  -fx-border-radius: 14;
+  -fx-padding: 10 14 10 14;
+  -fx-font-weight: 700;
+  -fx-cursor: hand;
+}
+
+.btn-primary {
+  -fx-background-color: rgba(52, 69, 98, 0.777);
+  -fx-text-fill: #0b1220;
+}
+
+.btn-primary:hover {
+  -fx-background-color: rgba(82, 108, 149, 0.98);
+}
+
+.btn-ghost {
+  -fx-background-color: rgba(255, 255, 255, 0.06);
+  -fx-text-fill: #858e9f;
+  -fx-border-color: rgba(255, 255, 255, 0.12);
+  -fx-border-width: 1;
+}
+
+.btn-ghost:hover {
+  -fx-background-color: rgb(255, 255, 255);
+}
+
+.badge {
+  -fx-padding: 6 10 6 10;
+  -fx-background-radius: 999;
+  -fx-font-weight: 900;
+  -fx-text-fill: #0b1220;
+  -fx-background-color: rgba(198, 197, 197, 0.8);
+}
+
+.badge-spam {
+  -fx-background-color: rgba(255, 90, 90, 0.95);
+}
+
+.badge-ham {
+  -fx-background-color: rgba(78, 214, 145, 0.95);
+}
+
+.progress {
+  -fx-accent: rgba(76, 142, 255, 0.95);
+  -fx-background-radius: 999;
+  -fx-border-radius: 999;
+}
+
+.list {
+  -fx-background-color: rgba(255, 255, 255, 0.03);
+  -fx-background-radius: 14;
+  -fx-border-radius: 14;
+  -fx-border-color: rgba(255, 255, 255, 0.1);
+}
+
+.list .list-cell {
+  -fx-background-color: transparent;
+  -fx-text-fill: #d2d5d9d1;
+  -fx-padding: 8 10 8 10;
+}
+
+.list .list-cell:filled:selected {
+  -fx-background-color: rgba(76, 142, 255, 0.18);
+  -fx-background-radius: 10;
+}
+/* ===============================
+   LANDING PAGE STYLES
+   =============================== */
+
+.landing-root {
+    -fx-background-color: radial-gradient(center 50% 20%, radius 70%, #0f172a 0%, #070a12 70%, #050610 100%);
+}
+
+.landing-top {
+    -fx-background-color: rgba(255,255,255,0.03);
+    -fx-border-color: rgba(255,255,255,0.08);
+    -fx-border-width: 0 0 1 0;
+}
+
+.landing-brand {
+    -fx-text-fill: #e2e8f0;
+    -fx-font-size: 16px;
+    -fx-font-weight: 900;
+}
+
+.landing-headline {
+    -fx-text-fill: #f8fafc;
+    -fx-font-size: 26px;
+    -fx-font-weight: 900;
+}
+
+.landing-card {
+    -fx-background-color: rgba(255,255,255,0.04);
+    -fx-background-radius: 18;
+    -fx-border-radius: 18;
+    -fx-border-color: rgba(255,255,255,0.10);
+    -fx-border-width: 1;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.60), 22, 0.25, 0, 8);
+}
+
+.landing-section-title {
+    -fx-text-fill: #e2e8f0;
+    -fx-font-size: 14px;
+    -fx-font-weight: 900;
+}
+
+.landing-section-body {
+    -fx-text-fill: rgba(226,232,240,0.78);
+    -fx-font-size: 12.5px;
+    -fx-line-spacing: 2px;
+}
+
+.landing-image-card {
+    -fx-background-color: rgba(255,255,255,0.04);
+    -fx-background-radius: 18;
+    -fx-border-radius: 18;
+    -fx-border-color: rgba(255,255,255,0.10);
+    -fx-border-width: 1;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.55), 18, 0.25, 0, 6);
+    -fx-padding: 10;
+}
+
+.landing-image-placeholder {
+    -fx-text-fill: rgba(226,232,240,0.65);
+    -fx-font-weight: 800;
+}
